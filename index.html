@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="codeBloom's accessibility excersise for students to practice making accessible websites.">
+    <title>Accessibility Excersise</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header>
+        <img src="./logo.png" alt="codeBloom logo" id="logo" width="50px" height="50px">
+        <h1>Html/CSS Exercise</h1>
+        <nav>
+            <ul>
+                <li><a href="#Student-profile" accesskey="s">PROFILE</a></li>
+                <li><a href="#html-queries" accesskey="q">HTML</a></li>
+                <li><a href="#CSS-queries" accesskey="q">CSS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <form>
+        <section role="region" aria-labelledby="Student-profile">
+            <h2 id="Student-profile">
+                Student Profile</h2>
+                            <div class="Profile">
+                             <label for="student-name">Name:</label>
+                                <input type="text" id="student-name" name="student-name">
+                            </div>
+
+                             <div class="Profile">
+                             <label for="student-email">Email:</label>
+                                <input type="email" id="student-email" name="student-email">
+                            </div>
+
+                                <div class="Profile">
+                                <label for="student-birth-date">D.O.B<span class="sr-only">(Date of Birth)</span>:</label>
+                                    <input type="date" id="student-birth-date" name="student-birth-date">
+                                </div>
+
+        </section>
+
+        <section role="region" aria-labelledby="html-queries">
+            <h2 id="html-queries">HTML</h2>
+             <div class="query-block"></div>
+                <p>1</p>
+                <fieldset class="query" name="html-query-one">
+                    <legend>HTML is a programming language</legend>
+                    <ul class="answers-list">
+                        <li>
+                            <label for ="q1-a1"><input type="radio" id="q1-a1" name="q1" value="false">True</label>
+                        </li>
+                        <li>
+                            <label for ="q1-a2"><input type="radio" id="q1-a2" name="q1" value="False">False</label>
+                        </li>
+                    </ul>
+                </fieldset>
+                </div>
+
+                 <div class="html-block"></div>
+                <p>2</p>
+                <fieldset class="query" name="html-query-two">
+                    <legend>Legends can be placed anywhere within a fieldset tag</legend>
+                    <ul class="answers-list">
+                        <li>
+                            <label for ="q2-a1"><input type="radio" id="q2-a1" name="q2" value="True">True</label>
+                        </li>
+                        <li>
+                            <label for ="q2-a2"><input type="radio" id="q2-a2" name="q2" value="True">False</label>
+                        </li>
+                    </ul>
+                </fieldset>
+                </div>
+
+                <div class="query-block"></div>
+                <p>3</p>
+                <fieldset class="query" name="html-query-three">
+                    <legend>What is the purpose of the head tag in HTML?</legend>
+                    <ul class="answers-list">
+                        <li>
+                            <label for ="q3-a1"><input type="checkbox" id="q3-a1" name="q3" value="Correct">To define the title of a document</label>
+                        </li>
+                        <li>
+                            <label for ="q3-a2"><input type="checkbox" id="q3-a2" name="q3" value="Incorrect">To define the style of a document</label>
+                        </li>
+                        <li>
+                            <label for ="q3-a3"><input type="checkbox" id="q3-a3" name="q3" value="Correct">To contain metadata about the HTML document</label>
+                        </li>
+                    </ul>
+                </fieldset>
+                </div>
+        </section>
+
+        <section role="region" aria-labelledby="CSS-queries">
+            <h2 id="CSS-queries">CSS</h2>
+             <div class="lastrow">
+                <div class="query-block">
+                    <label for="css-query"> CSS is used to control the layout of a web page?</label>
+                </div>
+                <div class="answer">
+                    <select id="css-query" name="css-query" required>
+                       <option value="">Select an option</option>
+                          <option value="Yes">Yes</option> 
+                          <option value="No">No</option>
+                    </select>
+                </div>
+
+
+                <div class="query-block">
+                    <label for="css-query">Would having two or more ID selector with the same name cause a smooth running and also help the browser to be able to target the correct HTML elements?</label>
+                </div>
+                <div class="answer">
+                    <select id="css-query" name="css-query" required>
+                       <option value="">Select an option</option>
+                          <option value="Yes">Yes</option> 
+                          <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div class="query-block">
+                    <label for="css-query">Do you have any Questions?</label>
+                </div>
+                <div class="answer">
+                   <textarea cols="24" rows="5" id="css-query" name="css-query" placeholder="A CSS box model is ....."></textarea>
+                </div>
+             </div>
+        </section>
+        <button type="submit" class="btn">Submit</button>
+        </form>
+    </main>
+    <footer>
+        <address>
+        <a href="#">codeBloom</a><br />Abuja <br />FCT<br /> Nigeria
+        </address>
+    </footer>
+</body>
+</html>
